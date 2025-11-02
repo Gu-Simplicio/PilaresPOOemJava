@@ -20,8 +20,12 @@ public class Pessoa {
         System.out.println("Nome alterado para " + n);
     }
     public void setIdade(int i){
-        this.idade = i;
-        System.out.println("Idade alterada para " + i);
+        if(i >= 0){
+            this.idade = i;
+            System.out.println("Idade alterada para " + i);
+        } else {
+            System.err.println("Erro ao salvar idade! Deve ser maior que 0");
+        }
     }
     public void setCPF(String c){
         this.cpf = c;
