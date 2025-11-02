@@ -23,7 +23,8 @@ Além dos códigos escritos, outra forma de estudos é esse README mesmo, aqui v
 POO é um **paradigma da programação**, ou seja, uma maneira de pensar o código através de um conceito, neste caso, o conceito principal é o de **objetos**
 
 ## Objetos
-Objetos seriam entidades, com seus próprios atributos (suas variáveis) e métodos (funções dentro do objeto), um objeto é criado através de uma classe, que seria um modelo para criação do objeto, e pode ser inicializada através de uma **instância**, que é quando pegamos o modelo criado por uma classe e criamos um objeto através dele, uma forma simples de ver isso é através do seguinte código:
-### Imagem de um objeto sendo criado e instânciado em Python
+Objetos seriam entidades, com seus próprios atributos (suas variáveis) e métodos (funções dentro do objeto), um objeto é criado através de uma classe, que seria um modelo para criação do objeto, e pode ser inicializada através de uma **instância**, que é quando pegamos o modelo criado por uma classe e criamos um objeto através dele, a seguir, temos um exemplo de criação de uma classe:
+
+![Exemplo de criação de classe](.prints/exemploCriaClasse.png)
 
 Os principais conceitos de objetos são seus atributos, métodos e construtores, falar mais sobre cada um jajá..
