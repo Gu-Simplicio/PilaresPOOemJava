@@ -2,8 +2,9 @@ package abstração;
 
 // classe abstrata, onde os métodos serão implementados quando herdada
 public abstract class PessoaAbstrata {
-    String nome;
-    int idade;
+    // atributos escrito "public" pois vou usar em outra classe
+    public String nome; 
+    public int idade;
 
     //construtor, funciona normalmente
     public PessoaAbstrata(String n, int i){
