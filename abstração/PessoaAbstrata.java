@@ -1,7 +1,7 @@
 package abstração;
 
 // classe abstrata, onde os métodos serão implementados quando herdada
-abstract class PessoaAbstrata {
+public abstract class PessoaAbstrata {
     String nome;
     int idade;
 
@@ -15,7 +15,8 @@ abstract class PessoaAbstrata {
     public abstract void getDados();
 }
 
-public class Pessoa extends PessoaAbstrata{
+// a classe pessoa herda de pessoaAbstrata.
+class Pessoa extends PessoaAbstrata{
     // construtor que passa os valores para dentro do construtor de Pessoa
     public Pessoa(String n, int i){
         super(n, i);
