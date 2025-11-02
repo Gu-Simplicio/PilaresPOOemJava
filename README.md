@@ -27,4 +27,4 @@ Objetos seriam entidades, com seus próprios atributos (suas variáveis) e méto
 
 ![Exemplo de criação de classe](.prints/exemploCriaClasse.png)
 
-Os principais conceitos de objetos são seus atributos, métodos e construtores, falar mais sobre cada um jajá..
+Na imagem, podemos ver alguns dos principais conceitos para criar uma classe.
